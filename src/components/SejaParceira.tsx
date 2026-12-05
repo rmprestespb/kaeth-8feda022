@@ -1,4 +1,4 @@
-import mascoteParceria from "@/assets/mascote-parceria-sentado.png";
+import mascoteParceria from "@/assets/mascote-parceria-natal.png";
 
 const WHATSAPP_BASE = "https://wa.me/5546999350070?text=";
 const waLink = (msg: string) => WHATSAPP_BASE + encodeURIComponent(msg);
