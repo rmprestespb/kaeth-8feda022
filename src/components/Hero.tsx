@@ -1,4 +1,4 @@
-import mascoteHero from "@/assets/mascote-homepage.png";
+import mascoteHero from "@/assets/mascote-natal.png";
 
 const SORA = { fontFamily: "'Sora', system-ui, sans-serif" };
 

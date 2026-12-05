@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import logoNatal from "@/assets/logo-natal.png";
 import { Menu, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 
@@ -28,33 +29,7 @@ const Navbar = () => {
       <div className="container mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <a href="#" className="flex items-center gap-3">
-          <span
-            className="w-9 h-9 rounded-[11px] flex items-center justify-center text-white font-extrabold text-sm"
-            style={{
-              fontFamily: "'Sora', sans-serif",
-              background:
-                "linear-gradient(140deg, #ffa22b 0%, #ff7a00 45%, #0b1220 46%, #0b1220 100%)",
-              boxShadow:
-                "0 0 0 1px rgba(255,255,255,.12), 0 0 16px rgba(255,140,0,.35)",
-            }}
-          >
-            TH
-          </span>
-          <span className="flex flex-col leading-none">
-            <span className="text-[9px] tracking-[0.4em] uppercase text-muted-foreground">
-              Agência
-            </span>
-            <span
-              className="text-lg font-extrabold tracking-tight bg-clip-text text-transparent mt-1"
-              style={{
-                fontFamily: "'Sora', sans-serif",
-                backgroundImage:
-                  "linear-gradient(96deg, #ffffff 0%, #ffb457 38%, #4da6ff 78%)",
-              }}
-            >
-              KAETH
-            </span>
-          </span>
+          <img src={logoNatal} alt="Agência Kaeth" className="h-14 w-auto" />
         </a>
 
         {/* Desktop Nav */}
