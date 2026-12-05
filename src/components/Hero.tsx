@@ -141,33 +141,6 @@ const Hero = () => {
               </a>
             </div>
 
-            {/* Stats */}
-            <div className="flex flex-wrap justify-center md:justify-start gap-8 sm:gap-12 mt-8 pt-5 border-t border-white/10 w-full max-w-xl animate-fade-up-delay-3">
-              <div className="flex flex-col items-center md:items-start gap-1.5">
-                <span className="font-extrabold text-2xl sm:text-3xl" style={{ ...SORA, color: "#ffb457" }}>
-                  +180
-                </span>
-                <span className="text-[10px] tracking-[0.24em] uppercase text-white/50">
-                  Projetos entregues
-                </span>
-              </div>
-              <div className="flex flex-col items-center md:items-start gap-1.5">
-                <span className="font-extrabold text-2xl sm:text-3xl" style={{ ...SORA, color: "#4da6ff" }}>
-                  7 anos
-                </span>
-                <span className="text-[10px] tracking-[0.24em] uppercase text-white/50">
-                  De estrada
-                </span>
-              </div>
-              <div className="flex flex-col items-center md:items-start gap-1.5">
-                <span className="font-extrabold text-2xl sm:text-3xl text-white" style={SORA}>
-                  4.9★
-                </span>
-                <span className="text-[10px] tracking-[0.24em] uppercase text-white/50">
-                  Avaliação dos clientes
-                </span>
-              </div>
-            </div>
           </div>
         </div>
       </div>

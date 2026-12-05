@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import mascoteTH from "@/assets/mascote-th.png";
+import mascoteTH from "@/assets/mascote-natal.png";
 
 const SPARKS = [
   { dx: "-140px", dy: "-110px", delay: "0s", color: "#FFC85A" },
