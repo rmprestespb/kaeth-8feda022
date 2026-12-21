@@ -92,6 +92,7 @@
 
   body {
     @apply bg-background text-foreground font-sans antialiased;
+    background: linear-gradient(135deg, #050F57 0%, #0153DD 55%, #06b6d4 130%) fixed;
     font-family: 'Inter', sans-serif;
   }
 }
