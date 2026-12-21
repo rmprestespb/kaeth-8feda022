@@ -60,6 +60,19 @@ const Hero = () => {
                     "radial-gradient(ellipse, rgba(255,138,0,.42) 0%, rgba(77,166,255,.18) 45%, transparent 72%)",
                 }}
               />
+              {/* K trabalhado atrás do mascote */}
+              <span
+                aria-hidden
+                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 select-none pointer-events-none font-black leading-none"
+                style={{
+                  fontSize: "clamp(320px, 42vw, 560px)",
+                  color: "rgba(1,83,221,.16)",
+                  WebkitTextStroke: "3px rgba(77,166,255,.55)",
+                  textShadow: "0 0 60px rgba(1,83,221,.45)",
+                }}
+              >
+                K
+              </span>
               <img
                 src={mascoteHero}
                 alt="Mascote TH da Agência Kaeth"
