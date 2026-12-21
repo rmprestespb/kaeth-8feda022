@@ -3,6 +3,7 @@ import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import OrcamentoRapido from "@/components/OrcamentoRapido";
 import AntesDepois from "@/components/AntesDepois";
+import MascoteGuia from "@/components/MascoteGuia";
 import Portfolio from "@/components/Portfolio";
 import WhyUs from "@/components/WhyUs";
 import ContactForm from "@/components/ContactForm";
@@ -20,6 +21,7 @@ const Index = () => {
       <WhyUs />
       <ContactForm />
       <Footer />
+      <MascoteGuia />
     </main>
   );
 };
