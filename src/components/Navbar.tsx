@@ -29,7 +29,7 @@ const Navbar = () => {
       <div className="container mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <a href="#" className="flex items-center gap-3">
-          <img src={logoNatal} alt="Agência Kaeth" className="h-14 w-auto" />
+          <img src={logoNatal} alt="Agência Kaeth" className="h-20 md:h-24 w-auto" />
         </a>
 
         {/* Desktop Nav */}
