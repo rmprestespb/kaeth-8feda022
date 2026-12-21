@@ -36,11 +36,11 @@ const MascoteGuia = () => {
   return (
     <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-2" style={aberto ? undefined : { animation: "mascote-flutua 14s ease-in-out infinite" }}>
       {aberto && (
-        <div className="w-[320px] max-w-[90vw] rounded-3xl bg-[#0a1a6e] border border-white/20 shadow-2xl overflow-hidden">
+        <div className="w-[430px] max-w-[94vw] rounded-3xl bg-[#0a1a6e] border border-white/20 shadow-2xl overflow-hidden">
           <div className="bg-[#0153DD] text-white font-black px-4 py-3 text-sm">
             Mascote Kaeth
           </div>
-          <div className="h-56 overflow-y-auto p-3 space-y-2">
+          <div className="h-[420px] max-h-[55vh] overflow-y-auto p-3 space-y-2">
             {msgs.map((m, i) => (
               <div
                 key={i}
