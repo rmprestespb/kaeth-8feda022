@@ -103,7 +103,7 @@ const Hero = () => {
                 className="font-extrabold leading-[0.9] tracking-tight mt-2 bg-clip-text text-transparent"
                 style={{
                   ...SORA,
-                  fontSize: "clamp(44px, 7.5vw, 96px)",
+                  fontSize: "clamp(56px, 9vw, 128px)",
                   backgroundImage: "linear-gradient(96deg, #ffffff 0%, #4d8dff 40%, #4da6ff 88%)",
                 }}
               >
@@ -114,14 +114,14 @@ const Hero = () => {
             {/* Subheadline */}
             <h1
               className="mt-4 font-semibold leading-snug text-foreground animate-fade-up-delay-2"
-              style={{ ...SORA, fontSize: "clamp(20px, 2.4vw, 32px)" }}
+              style={{ ...SORA, fontSize: "clamp(24px, 3vw, 40px)" }}
             >
               Sua marca com{" "}
               <span style={{ color: "#4d8dff" }}>presença de verdade</span>
             </h1>
 
             {/* Subtítulo */}
-            <p className="mt-4 max-w-md text-sm sm:text-base leading-relaxed text-white/65 animate-fade-up-delay-2">
+            <p className="mt-4 max-w-lg text-base sm:text-lg leading-relaxed text-white/65 animate-fade-up-delay-2">
               Criamos sites, campanhas e identidade visual para empresas que
               querem ser lembradas. Estratégia, design e tecnologia no mesmo
               lugar.
@@ -153,6 +153,13 @@ const Hero = () => {
               >
                 Ver portfólio
               </a>
+            </div>
+
+            {/* Selos */}
+            <div className="flex flex-wrap justify-center md:justify-start gap-2 mt-6 text-xs sm:text-sm text-white/85">
+              <span className="bg-white/10 px-3 py-2 rounded-full">✓ Site R$ 99,90/mês</span>
+              <span className="bg-white/10 px-3 py-2 rounded-full">✓ WhatsApp integrado</span>
+              <span className="bg-white/10 px-3 py-2 rounded-full">✓ Suporte</span>
             </div>
 
           </div>
