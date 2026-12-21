@@ -34,7 +34,7 @@ const MascoteGuia = () => {
     setMsgs([...msgs, { de: "eu", texto: p.pergunta }, { de: "mascote", texto: p.resposta }]);
 
   return (
-    <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-2">
+    <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-2" style={aberto ? undefined : { animation: "mascote-flutua 14s ease-in-out infinite" }}>
       {aberto && (
         <div className="w-[320px] max-w-[90vw] rounded-3xl bg-[#0a1a6e] border border-white/20 shadow-2xl overflow-hidden">
           <div className="bg-[#0153DD] text-white font-black px-4 py-3 text-sm">
@@ -73,10 +73,16 @@ const MascoteGuia = () => {
           </a>
         </div>
       )}
+      {!aberto && (
+        <div className="bg-white text-[#050F57] text-xs font-bold px-3 py-2 rounded-2xl shadow-lg">
+          Precisa de site? Toca em mim!
+        </div>
+      )}
+      <style>{`@keyframes mascote-flutua{0%{transform:translate(0,0)}25%{transform:translate(-38vw,-12vh)}50%{transform:translate(-62vw,0)}75%{transform:translate(-30vw,-18vh)}100%{transform:translate(0,0)}}`}</style>
       <button
         onClick={() => setAberto(!aberto)}
         aria-label="Abrir mascote guia"
-        className="w-16 h-16 rounded-full bg-[#0153DD] border-2 border-white/40 shadow-[0_0_24px_rgba(1,83,221,.7)] overflow-hidden hover:scale-105 transition-transform"
+        className="w-24 h-24 rounded-full bg-[#0153DD] border-2 border-white/40 shadow-[0_0_24px_rgba(1,83,221,.7)] overflow-hidden hover:scale-105 transition-transform"
       >
         <img src={mascote} alt="Mascote Kaeth" className="w-full h-full object-cover object-top" />
       </button>
