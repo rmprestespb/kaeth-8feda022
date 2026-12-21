@@ -9,7 +9,7 @@ const Hero = () => {
       className="relative min-h-screen flex items-center overflow-hidden px-5 sm:px-8 pt-24 pb-10"
       style={{
         background:
-          "radial-gradient(120% 90% at 50% 0%, #101828 0%, #06070a 55%, #04050700 100%), #06070a",
+          "radial-gradient(120% 90% at 50% 0%, #022698 0%, #050F57 55%, #04050700 100%), #050F57",
       }}
     >
       {/* grade sutil */}
@@ -90,7 +90,7 @@ const Hero = () => {
                 style={{
                   ...SORA,
                   fontSize: "clamp(44px, 7.5vw, 96px)",
-                  backgroundImage: "linear-gradient(96deg, #ffffff 0%, #ffb457 40%, #4da6ff 88%)",
+                  backgroundImage: "linear-gradient(96deg, #ffffff 0%, #4d8dff 40%, #4da6ff 88%)",
                 }}
               >
                 KAETH
@@ -103,7 +103,7 @@ const Hero = () => {
               style={{ ...SORA, fontSize: "clamp(20px, 2.4vw, 32px)" }}
             >
               Sua marca com{" "}
-              <span style={{ color: "#ffb457" }}>presença de verdade</span>
+              <span style={{ color: "#4d8dff" }}>presença de verdade</span>
             </h1>
 
             {/* Subtítulo */}
@@ -120,8 +120,8 @@ const Hero = () => {
                 className="relative overflow-hidden inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-[13px] tracking-[0.1em] uppercase transition-transform hover:-translate-y-0.5"
                 style={{
                   ...SORA,
-                  color: "#0a0c11",
-                  background: "linear-gradient(100deg, #ffb457, #ff8a00)",
+                  color: "#050F57",
+                  background: "linear-gradient(100deg, #4d8dff, #0136B8)",
                   boxShadow: "0 14px 34px rgba(255,138,0,.3)",
                 }}
               >

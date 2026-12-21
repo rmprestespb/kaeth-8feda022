@@ -2,13 +2,13 @@ import { Link } from "react-router-dom";
 import mascoteTH from "@/assets/mascote-natal-2.png";
 
 const SPARKS = [
-  { dx: "-140px", dy: "-110px", delay: "0s", color: "#FFC85A" },
+  { dx: "-140px", dy: "-110px", delay: "0s", color: "#6ba3ff" },
   { dx: "160px", dy: "-80px", delay: "0.2s", color: "#6FC0FF" },
   { dx: "-180px", dy: "70px", delay: "0.45s", color: "#6FC0FF" },
-  { dx: "140px", dy: "130px", delay: "0.6s", color: "#FFC85A" },
+  { dx: "140px", dy: "130px", delay: "0.6s", color: "#6ba3ff" },
   { dx: "0px", dy: "-210px", delay: "0.8s", color: "#FFFFFF" },
   { dx: "-70px", dy: "200px", delay: "1s", color: "#6FC0FF" },
-  { dx: "220px", dy: "25px", delay: "1.15s", color: "#FFC85A" },
+  { dx: "220px", dy: "25px", delay: "1.15s", color: "#6ba3ff" },
   { dx: "-230px", dy: "-25px", delay: "1.3s", color: "#FFFFFF" },
 ];
 
@@ -37,7 +37,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
       className="relative overflow-hidden min-h-screen flex items-center pt-24 pb-20 md:pt-28 md:pb-28"
       style={{
         background:
-          "radial-gradient(110% 60% at 50% 42%, #14202E 0%, #0A0E14 48%, #05070A 100%)",
+          "radial-gradient(110% 60% at 50% 42%, #022698 0%, #050F57 48%, #050F57 100%)",
       }}
     >
       <div className="absolute -inset-32 robo-grid-bg" aria-hidden="true" />
@@ -90,7 +90,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
               profissional por apenas
               <span
                 className="robo-caret inline-block w-2.5 md:w-3.5 h-8 md:h-11 ml-2 -mb-1.5 align-middle"
-                style={{ background: "#FFB020", boxShadow: "0 0 18px rgba(255,176,32,.9)" }}
+                style={{ background: "#0153DD", boxShadow: "0 0 18px rgba(255,176,32,.9)" }}
               />
             </span>
           </h2>
@@ -141,12 +141,12 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
 
         <div className="flex flex-col items-center gap-7 md:gap-8">
           <p className="robo-price flex items-baseline gap-2 justify-center flex-wrap">
-            <span className="text-3xl md:text-5xl font-extrabold" style={{ color: "#FFB020" }}>
+            <span className="text-3xl md:text-5xl font-extrabold" style={{ color: "#0153DD" }}>
               R$
             </span>
             <span
               className="text-6xl sm:text-7xl md:text-8xl font-extrabold leading-none"
-              style={{ color: "#FFC85A" }}
+              style={{ color: "#6ba3ff" }}
             >
               99,90
             </span>
@@ -167,8 +167,8 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
               rel="noopener noreferrer"
               className="robo-cta inline-flex items-center justify-center gap-2 font-extrabold text-base md:text-lg h-14 px-8 md:px-10 rounded-full transition-transform hover:-translate-y-0.5 hover:scale-[1.02]"
               style={{
-                color: "#0A0E14",
-                background: "linear-gradient(100deg, #FFB020, #FFD98A 45%, #FFB020)",
+                color: "#050F57",
+                background: "linear-gradient(100deg, #0153DD, #8ab6ff 45%, #0153DD)",
               }}
             >
               Garantir Meu Site Agora

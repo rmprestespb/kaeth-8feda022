@@ -110,7 +110,7 @@ const adicionais = [
 
 const SitesAssinatura = () => {
   return (
-    <div className="min-h-screen text-foreground" style={{ background: "#05070A" }}>
+    <div className="min-h-screen text-foreground" style={{ background: "#050F57" }}>
       <Navbar />
       {/* ROBÔ VENDEDOR — banner animado */}
       <RoboVendedorBanner whatsappUrl={WHATSAPP_URL} />
@@ -319,7 +319,7 @@ const SitesAssinatura = () => {
             style={{
               border: "1px solid rgba(255,176,32,.3)",
               background:
-                "radial-gradient(120% 100% at 50% 0%, #14202E 0%, #0A0E14 55%, #05070A 100%)",
+                "radial-gradient(120% 100% at 50% 0%, #022698 0%, #050F57 55%, #050F57 100%)",
               boxShadow: NEON_GLOW,
             }}
           >

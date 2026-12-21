@@ -23,7 +23,7 @@ const Betaplay = () => {
           <span
             className="px-4 py-1.5 rounded-full text-xs font-bold tracking-[0.2em] uppercase border"
             style={{
-              color: '#00ff9d',
+              color: '#3399ff',
               borderColor: 'rgba(0, 255, 157, 0.4)',
               textShadow: '0 0 8px rgba(0, 255, 157, 0.6), 0 0 20px rgba(0, 255, 157, 0.3)',
               boxShadow: '0 0 12px rgba(0, 255, 157, 0.15), inset 0 0 12px rgba(0, 255, 157, 0.05)',
@@ -68,7 +68,7 @@ const Betaplay = () => {
             className="group inline-flex items-center gap-3 px-8 py-4 rounded-full font-semibold text-sm sm:text-base transition-all duration-300 hover:scale-105"
             style={{
               backgroundColor: 'rgba(0, 255, 157, 0.08)',
-              color: '#00ff9d',
+              color: '#3399ff',
               border: '1px solid rgba(0, 255, 157, 0.3)',
               textShadow: '0 0 8px rgba(0, 255, 157, 0.4)',
               boxShadow: '0 0 20px rgba(0, 255, 157, 0.1)',
@@ -77,7 +77,7 @@ const Betaplay = () => {
             <span>Conectar ao Laboratório: Ver algo incrível</span>
             <ArrowRight
               className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1"
-              style={{ color: '#00ff9d' }}
+              style={{ color: '#3399ff' }}
             />
           </a>
         </div>

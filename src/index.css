@@ -6,73 +6,73 @@
 
 @layer base {
   :root {
-    --background: 240 10% 4%;
+    --background: 233 89% 18%;
     --foreground: 0 0% 98%;
 
-    --card: 240 10% 8%;
+    --card: 224 97% 22%;
     --card-foreground: 0 0% 98%;
 
-    --popover: 240 10% 8%;
+    --popover: 224 97% 22%;
     --popover-foreground: 0 0% 98%;
 
-    --primary: 270 91% 65%;
+    --primary: 217 99% 44%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 187 94% 43%;
+    --secondary: 218 99% 36%;
     --secondary-foreground: 0 0% 100%;
 
-    --muted: 240 10% 15%;
-    --muted-foreground: 240 5% 65%;
+    --muted: 220 96% 31%;
+    --muted-foreground: 217 80% 82%;
 
-    --accent: 270 91% 65%;
+    --accent: 217 99% 44%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 240 10% 18%;
-    --input: 240 10% 18%;
-    --ring: 270 91% 65%;
+    --border: 218 90% 38%;
+    --input: 218 90% 38%;
+    --ring: 217 99% 55%;
 
     --radius: 0.75rem;
 
     /* Custom gradients */
-    --gradient-primary: linear-gradient(135deg, hsl(270, 91%, 65%) 0%, hsl(187, 94%, 43%) 100%);
-    --gradient-primary-hover: linear-gradient(135deg, hsl(270, 91%, 70%) 0%, hsl(187, 94%, 50%) 100%);
-    --gradient-glow: 0 0 40px hsl(270 91% 65% / 0.4), 0 0 80px hsl(187 94% 43% / 0.2);
-    --gradient-card: linear-gradient(145deg, hsl(240 10% 12%) 0%, hsl(240 10% 6%) 100%);
+    --gradient-primary: linear-gradient(135deg, #0153DD 0%, #0136B8 100%);
+    --gradient-primary-hover: linear-gradient(135deg, #1a6bf5 0%, #0153DD 100%);
+    --gradient-glow: 0 0 40px hsl(217 99% 44% / 0.45), 0 0 80px hsl(218 99% 36% / 0.25);
+    --gradient-card: linear-gradient(145deg, #022698 0%, #050F57 100%);
 
     /* Glassmorphism */
-    --glass-bg: hsl(240 10% 10% / 0.6);
+    --glass-bg: hsl(233 89% 18% / 0.65);
     --glass-border: hsl(0 0% 100% / 0.1);
 
     /* Gold accent (planos / assinatura) */
-    --gold: 33 74% 62%;
-    --gold-foreground: 350 60% 6%;
-    --gradient-gold: linear-gradient(135deg, hsl(38 80% 68%) 0%, hsl(28 78% 52%) 100%);
-    --shadow-gold: 0 0 40px hsl(33 74% 62% / 0.28), 0 0 90px hsl(33 74% 62% / 0.12);
+    --gold: 217 99% 55%;
+    --gold-foreground: 0 0% 100%;
+    --gradient-gold: linear-gradient(135deg, #0153DD 0%, #0136B8 100%);
+    --shadow-gold: 0 0 40px hsl(217 99% 44% / 0.35), 0 0 90px hsl(218 99% 36% / 0.15);
 
     /* Bordô / vinho (landing sites por assinatura) */
-    --burgundy: 345 60% 5%;
-    --wine: 352 68% 20%;
-    --bordo: 351 65% 30%;
-    --gradient-burgundy: linear-gradient(160deg, hsl(345 60% 5%) 0%, hsl(352 68% 14%) 45%, hsl(351 65% 24%) 100%);
+    --burgundy: 233 89% 18%;
+    --wine: 224 97% 31%;
+    --bordo: 218 99% 36%;
+    --gradient-burgundy: linear-gradient(160deg, #050F57 0%, #022698 45%, #0136B8 100%);
 
     /* Modelos Premium (esmeralda / dourado / grafite) */
-    --emerald: 147 82% 34%;
+    --emerald: 217 99% 44%;
     --emerald-foreground: 0 0% 100%;
-    --graphite: 0 0% 11%;
+    --graphite: 233 89% 18%;
     --graphite-foreground: 0 0% 98%;
     --light-gray: 0 0% 97%;
-    --gradient-emerald: linear-gradient(135deg, hsl(147 82% 34%) 0%, hsl(160 70% 42%) 100%);
-    --shadow-emerald: 0 0 40px hsl(147 82% 34% / 0.28), 0 18px 60px hsl(147 82% 34% / 0.14);
+    --gradient-emerald: linear-gradient(135deg, #0153DD 0%, #0136B8 100%);
+    --shadow-emerald: 0 0 40px hsl(217 99% 44% / 0.35), 0 18px 60px hsl(218 99% 36% / 0.18);
     --shadow-soft: 0 10px 30px -12px hsl(0 0% 0% / 0.55);
   }
 }
 
 @layer components {
   .glow-gold-text {
-    text-shadow: 0 0 24px hsl(33 74% 62% / 0.55), 0 0 60px hsl(33 74% 62% / 0.25);
+    text-shadow: 0 0 24px hsl(217 99% 55% / 0.6), 0 0 60px hsl(217 99% 44% / 0.3);
   }
 
   .burgundy-bg {
@@ -143,7 +143,7 @@
   }
 
   .glow-text {
-    text-shadow: 0 0 40px hsl(270 91% 65% / 0.5);
+    text-shadow: 0 0 40px hsl(217 99% 55% / 0.55);
   }
 
   .gradient-gold-text {
@@ -229,10 +229,10 @@
 
 @keyframes pulseGlow {
   0%, 100% {
-    box-shadow: 0 0 20px hsl(270 91% 65% / 0.3), 0 0 40px hsl(187 94% 43% / 0.2);
+    box-shadow: 0 0 20px hsl(217 99% 55% / 0.3), 0 0 40px hsl(218 99% 44% / 0.2);
   }
   50% {
-    box-shadow: 0 0 40px hsl(270 91% 65% / 0.5), 0 0 80px hsl(187 94% 43% / 0.3);
+    box-shadow: 0 0 40px hsl(217 99% 55% / 0.5), 0 0 80px hsl(218 99% 44% / 0.3);
   }
 }
 
@@ -242,11 +242,11 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: hsl(240 10% 8%);
+  background: #050F57;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, hsl(270 91% 65%) 0%, hsl(187 94% 43%) 100%);
+  background: linear-gradient(180deg, #0153DD 0%, #0136B8 100%);
   border-radius: 4px;
 }
 
@@ -280,13 +280,13 @@
 }
 
 @keyframes robo-price-glow {
-  0%, 100% { text-shadow: 0 0 18px hsl(33 74% 62% / 0.55), 0 0 55px hsl(33 74% 62% / 0.25); }
-  50% { text-shadow: 0 0 26px hsl(38 90% 70% / 0.9), 0 0 85px hsl(33 74% 62% / 0.45); }
+  0%, 100% { text-shadow: 0 0 18px hsl(217 99% 55% / 0.55), 0 0 55px hsl(217 99% 55% / 0.25); }
+  50% { text-shadow: 0 0 26px hsl(217 99% 65% / 0.9), 0 0 85px hsl(217 99% 55% / 0.45); }
 }
 
 @keyframes robo-cta-pulse {
-  0%, 100% { box-shadow: 0 0 0 0 hsl(33 74% 62% / 0.5), 0 12px 40px hsl(33 74% 62% / 0.25); }
-  50% { box-shadow: 0 0 0 16px hsl(33 74% 62% / 0), 0 12px 40px hsl(33 74% 62% / 0.4); }
+  0%, 100% { box-shadow: 0 0 0 0 hsl(217 99% 55% / 0.5), 0 12px 40px hsl(217 99% 55% / 0.25); }
+  50% { box-shadow: 0 0 0 16px hsl(217 99% 55% / 0), 0 12px 40px hsl(217 99% 55% / 0.4); }
 }
 
 @keyframes robo-spark {
@@ -304,8 +304,8 @@
 
 .robo-grid-bg {
   background-image:
-    linear-gradient(hsl(33 74% 62% / 0.14) 1px, transparent 1px),
-    linear-gradient(90deg, hsl(33 74% 62% / 0.14) 1px, transparent 1px);
+    linear-gradient(hsl(217 99% 55% / 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, hsl(217 99% 55% / 0.14) 1px, transparent 1px);
   background-size: 120px 120px, 120px 120px;
   animation: robo-grid-pan 6s linear infinite;
   -webkit-mask-image: radial-gradient(70% 60% at 50% 45%, #000 0%, transparent 78%);

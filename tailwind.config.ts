@@ -51,7 +51,7 @@ export default {
           foreground: "hsl(var(--card-foreground))",
         },
         neon: {
-          purple: "hsl(270, 91%, 65%)",
+          purple: "#0153DD",
           cyan: "hsl(187, 94%, 43%)",
         },
         gold: {
