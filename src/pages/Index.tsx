@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
+import OrcamentoRapido from "@/components/OrcamentoRapido";
 import Portfolio from "@/components/Portfolio";
 import WhyUs from "@/components/WhyUs";
 import ContactForm from "@/components/ContactForm";
@@ -11,6 +12,7 @@ const Index = () => {
     <main className="min-h-screen bg-background overflow-x-hidden">
       <Navbar />
       <Hero />
+      <OrcamentoRapido />
       <Services />
       <Portfolio />
       <WhyUs />
