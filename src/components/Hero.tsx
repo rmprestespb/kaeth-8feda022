@@ -65,9 +65,9 @@ const Hero = () => {
                 aria-hidden
                 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 select-none pointer-events-none font-black leading-none"
                 style={{
-                  fontSize: "clamp(460px, 58vw, 780px)",
-                  color: "rgba(1,83,221,.22)",
-                  WebkitTextStroke: "4px rgba(77,166,255,.7)",
+                  fontSize: "clamp(520px, 64vw, 900px)",
+                  color: "rgba(1,83,221,.10)",
+                  WebkitTextStroke: "5px rgba(77,166,255,.95)",
                   textShadow: "0 0 60px rgba(1,83,221,.45)",
                 }}
               >
