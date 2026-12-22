@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import mascoteTH from "@/assets/mascote-natal-2.png";
+import mascoteTH from "@/assets/mascote-mesa.png";
 
 const SPARKS = [
   { dx: "-140px", dy: "-110px", delay: "0s", color: "#6ba3ff" },
@@ -113,7 +113,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
             <img
               src={mascoteTH}
               alt="Mascote TH da Agência Kaeth"
-              className="w-[260px] sm:w-[360px] md:w-[460px] h-auto"
+              className="w-full max-w-[760px] h-auto rounded-3xl"
               style={{
                 filter:
                   "drop-shadow(0 0 26px rgba(46,155,255,.55)) drop-shadow(0 0 46px rgba(255,176,32,.28)) drop-shadow(0 30px 40px rgba(0,0,0,.6))",
