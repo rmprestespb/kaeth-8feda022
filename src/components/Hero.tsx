@@ -1,7 +1,7 @@
 import heroFundo from "@/assets/hero-kaeth-fundo.png";
 const Hero=()=>(
 <section id="inicio" className="relative w-full overflow-hidden" style={{height:"100svh",background:"#111827"}}>
-<img src={heroFundo} alt="" className="absolute left-0 bottom-0 h-[86%] w-[62%] object-contain object-left-bottom opacity-95"/>
+<img src={heroFundo} alt="" className="absolute left-0 bottom-0 h-[94%] w-[68%] object-contain object-left-bottom" style={{maskImage:"linear-gradient(to right,#000 78%,transparent 100%),linear-gradient(to top,#000 88%,transparent 100%)",maskComposite:"intersect",WebkitMaskImage:"linear-gradient(to right,#000 78%,transparent 100%)"}}/>
 <div className="relative z-10 h-full container mx-auto px-6 grid md:grid-cols-2 items-center">
 <div className="hidden md:block"/>
 <div className="flex flex-col items-center md:items-start text-center md:text-left pt-20">
