@@ -22,7 +22,7 @@
     --secondary: 222 47% 11%;
     --secondary-foreground: 0 0% 100%;
 
-    --muted: 220 96% 31%;
+    --muted: 222 47% 10%;
     --muted-foreground: 217 80% 82%;
 
     --accent: 217 99% 44%;
@@ -31,7 +31,7 @@
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 218 90% 38%;
+    --border: 222 30% 18%;
     --input: 218 90% 38%;
     --ring: 217 99% 55%;
 
@@ -41,7 +41,7 @@
     --gradient-primary: linear-gradient(135deg, #F59E0B 0%, #B45309 100%);
     --gradient-primary-hover: linear-gradient(135deg, #1a6bf5 0%, #F59E0B 100%);
     --gradient-glow: 0 0 40px hsl(217 99% 44% / 0.45), 0 0 80px hsl(218 99% 36% / 0.25);
-    --gradient-card: linear-gradient(145deg, #022698 0%, #050F57 100%);
+    --gradient-card: linear-gradient(145deg, #111827 0%, #050F57 100%);
 
     /* Glassmorphism */
     --glass-bg: rgba(17,24,39,.72);
@@ -57,7 +57,7 @@
     --burgundy: 233 89% 18%;
     --wine: 224 97% 31%;
     --bordo: 218 99% 36%;
-    --gradient-burgundy: linear-gradient(160deg, #050F57 0%, #022698 45%, #B45309 100%);
+    --gradient-burgundy: linear-gradient(160deg, #050F57 0%, #111827 45%, #B45309 100%);
 
     /* Modelos Premium (esmeralda / dourado / grafite) */
     --emerald: 217 99% 44%;
