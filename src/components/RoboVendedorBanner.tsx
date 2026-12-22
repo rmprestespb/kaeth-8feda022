@@ -34,8 +34,8 @@ interface RoboVendedorBannerProps {
 const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
   return (
     <section
-      className="relative overflow-hidden min-h-screen flex items-center pt-24 pb-20 md:pt-28 md:pb-28"
-      style={{
+      className="relative overflow-hidden flex items-center pt-20 pb-4"
+      style={{height:"100svh",
         background:
           "radial-gradient(110% 60% at 50% 42%, #022698 0%, #050F57 48%, #050F57 100%)",
       }}
@@ -74,15 +74,15 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
         ))}
       </div>
 
-      <div className="relative z-10 container mx-auto px-6 flex flex-col items-center gap-6 md:gap-8 text-center">
-        <div className="flex flex-col items-center gap-4 md:gap-5">
+      <div className="relative z-10 container mx-auto px-6 flex flex-col items-center gap-3 text-center">
+        <div className="flex flex-col items-center gap-1">
           <span
             className="text-xs md:text-sm font-semibold uppercase tracking-[0.4em]"
             style={{ color: "#2E9BFF", textShadow: "0 0 20px rgba(46,155,255,.6)" }}
           >
             Agência Kaeth
           </span>
-          <h2 className="text-3xl sm:text-5xl md:text-6xl font-extrabold leading-tight max-w-3xl text-[#F2F5F8]">
+          <h2 className="text-2xl sm:text-4xl md:text-5xl font-extrabold leading-tight max-w-3xl text-[#F2F5F8]">
             <span className="block overflow-hidden robo-reveal-1">
               Sua empresa com site
             </span>
@@ -113,7 +113,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
             <img
               src={mascoteTH}
               alt="Mascote TH da Agência Kaeth"
-              className="w-full h-auto rounded-3xl"
+              className="w-auto max-w-full h-[46svh] object-contain rounded-3xl"
               style={{
                 filter:
                   "drop-shadow(0 0 26px rgba(46,155,255,.55)) drop-shadow(0 0 46px rgba(255,176,32,.28)) drop-shadow(0 30px 40px rgba(0,0,0,.6))",
@@ -139,13 +139,13 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
           </div>
         </div>
 
-        <div className="flex flex-col items-center gap-7 md:gap-8">
+        <div className="flex flex-col items-center gap-2">
           <p className="robo-price flex items-baseline gap-2 justify-center flex-wrap">
-            <span className="text-3xl md:text-5xl font-extrabold" style={{ color: "#0153DD" }}>
+            <span className="text-2xl md:text-3xl font-extrabold" style={{ color: "#0153DD" }}>
               R$
             </span>
             <span
-              className="text-6xl sm:text-7xl md:text-8xl font-extrabold leading-none"
+              className="text-5xl sm:text-6xl md:text-6xl font-extrabold leading-none"
               style={{ color: "#6ba3ff" }}
             >
               99,90
@@ -155,7 +155,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
             </span>
           </p>
 
-          <p className="text-sm md:text-lg max-w-lg" style={{ color: "#9FB0C2" }}>
+          <p className="text-xs md:text-sm max-w-lg" style={{ color: "#9FB0C2" }}>
             Desenvolvido pela Agência Kaeth • Sem taxa de adesão • Pronto para
             vender
           </p>
@@ -165,7 +165,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="robo-cta inline-flex items-center justify-center gap-2 font-extrabold text-base md:text-lg h-14 px-8 md:px-10 rounded-full transition-transform hover:-translate-y-0.5 hover:scale-[1.02]"
+              className="robo-cta inline-flex items-center justify-center gap-2 font-extrabold text-base md:text-lg h-11 px-7 rounded-full transition-transform hover:-translate-y-0.5 hover:scale-[1.02]"
               style={{
                 color: "#050F57",
                 background: "linear-gradient(100deg, #0153DD, #8ab6ff 45%, #0153DD)",
@@ -176,7 +176,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
 
             <Link
               to="/modelos"
-              className="inline-flex items-center justify-center gap-2 text-base md:text-lg font-semibold h-14 px-8 md:px-10 rounded-full border border-white/20 bg-white/5 backdrop-blur-md hover:bg-white/10 transition-colors"
+              className="inline-flex items-center justify-center gap-2 text-base md:text-lg font-semibold h-11 px-7 rounded-full border border-white/20 bg-white/5 backdrop-blur-md hover:bg-white/10 transition-colors"
               style={{ color: "#F2F5F8" }}
             >
               Ver modelos
