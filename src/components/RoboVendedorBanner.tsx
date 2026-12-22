@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import mascoteTH from "@/assets/mascote-mesa.png";
+import mascoteTH from "@/assets/mascote-mesa-4k.webp";
 
 const SPARKS = [
   { dx: "-140px", dy: "-110px", delay: "0s", color: "#6ba3ff" },
@@ -74,7 +74,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
         ))}
       </div>
 
-      <div className="relative z-10 container mx-auto px-6 flex flex-col items-center gap-10 md:gap-14 text-center">
+      <div className="relative z-10 container mx-auto px-6 flex flex-col items-center gap-6 md:gap-8 text-center">
         <div className="flex flex-col items-center gap-4 md:gap-5">
           <span
             className="text-xs md:text-sm font-semibold uppercase tracking-[0.4em]"
@@ -96,7 +96,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
           </h2>
         </div>
 
-        <div className="relative flex items-center justify-center w-full max-w-2xl h-[340px] sm:h-[440px] md:h-[560px]">
+        <div className="relative flex items-center justify-center w-full max-w-[1500px]">
           <div
             className="absolute w-[300px] h-[300px] sm:w-[420px] sm:h-[420px] md:w-[520px] md:h-[520px] rounded-full blur-2xl robo-neon-blue"
             style={{ background: "radial-gradient(circle, rgba(46,155,255,.32), transparent 66%)" }}
@@ -113,7 +113,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
             <img
               src={mascoteTH}
               alt="Mascote TH da Agência Kaeth"
-              className="w-full max-w-[760px] h-auto rounded-3xl"
+              className="w-full h-auto rounded-3xl"
               style={{
                 filter:
                   "drop-shadow(0 0 26px rgba(46,155,255,.55)) drop-shadow(0 0 46px rgba(255,176,32,.28)) drop-shadow(0 30px 40px rgba(0,0,0,.6))",
