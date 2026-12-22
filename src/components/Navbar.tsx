@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import logoNatal from "@/assets/logo-natal.png";
 import { Menu, X } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 
@@ -22,14 +21,13 @@ const Navbar = () => {
     { name: "Portfólio", href: "#portfolio", isRoute: false },
     { name: "Processo", href: "#processo", isRoute: false },
     { name: "Quem Somos", href: "/quem-somos", isRoute: true },
-    { name: "Site", href: "/sites-assinatura", isRoute: true },
     { name: "Contato", href: "#contato", isRoute: false },
   ];
   return <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? "glass-card py-4" : "bg-transparent py-6"}`}>
       <div className="container mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <a href="#" className="flex items-center gap-3">
-          <img src={logoNatal} alt="Agência Kaeth" className="h-20 md:h-24 w-auto" />
+          <span className="flex items-center gap-2"><span className="text-3xl font-black"><span style={{color:"#F59E0B"}}>T</span><span style={{color:"#0EA5E9"}}>H</span></span><span className="leading-none"><span className="block text-[9px] tracking-[0.35em] text-white/70">AGÊNCIA</span><span className="block text-xl font-black text-white">KAE<span style={{color:"#F59E0B"}}>TH</span></span></span></span>
         </a>
 
         {/* Desktop Nav */}
