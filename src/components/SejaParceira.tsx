@@ -9,7 +9,7 @@ const SejaParceira = () => {
       <style>{`
         .kaeth-parceria { --laranja: #0153DD; --azul: #4db8ff; --tinta: #f1f4fa; --tinta-2: #b3bfd2; --tinta-3: #8d9bb2;
           font-family: Archivo, Helvetica, sans-serif; color: var(--tinta);
-          background: radial-gradient(120% 80% at 12% 0%, #022698 0%, #06080e 55%, #05070c 100%);
+          background: radial-gradient(120% 80% at 12% 0%, #111827 0%, #06080e 55%, #05070c 100%);
           border-radius: 24px; overflow: hidden; border: 1px solid rgba(255,255,255,.08); }
         .kaeth-parceria a { text-decoration: none; color: var(--laranja); }
         .kaeth-parceria a:hover { color: var(--azul); }
@@ -26,7 +26,7 @@ const SejaParceira = () => {
         .kp-mascote { width: 100%; max-width: 470px; height: auto; display: block; margin: 0 auto;
           filter: drop-shadow(0 32px 48px rgba(0,0,0,.6)); }
         .kp-btn { padding: 15px 26px; border-radius: 12px; font-weight: 700; font-size: 15px;
-          background: linear-gradient(100deg, #0136B8, #4d8dff); color: #050F57 !important; }
+          background: linear-gradient(100deg, #0136B8, #4d8dff); color: #0B1220 !important; }
         .kp-btn-ghost { padding: 15px 26px; border-radius: 12px; border: 1px solid rgba(77,184,255,.4); color: #cfe6ff !important; font-weight: 600; font-size: 15px; }
         .kp-metas { display: flex; gap: 32px; font-size: 12px; color: #7f8da3; flex-wrap: wrap; }
 
@@ -53,16 +53,16 @@ const SejaParceira = () => {
         .kp-card--azul { border-color: rgba(77,184,255,.32); background: linear-gradient(170deg, rgba(12,26,44,.92), rgba(8,10,16,.75)); box-shadow: 0 24px 60px -32px rgba(77,184,255,.45); }
         .kp-card--azul .kp-topo, .kp-card--azul .kp-preco { color: var(--azul); }
         .kp-card--azul .kp-cta { background: rgba(77,184,255,.14); border: 1px solid rgba(77,184,255,.45); color: #b9e2ff !important; }
-        .kp-card--destaque .kp-cta { background: linear-gradient(100deg, #0136B8, #4d8dff); color: #050F57 !important; }
+        .kp-card--destaque .kp-cta { background: linear-gradient(100deg, #0136B8, #4d8dff); color: #0B1220 !important; }
         .kp-selo { position: absolute; top: -12px; left: 26px; padding: 5px 12px; border-radius: 999px;
-          background: linear-gradient(100deg, #0136B8, #4db8ff); color: #050F57;
+          background: linear-gradient(100deg, #0136B8, #4db8ff); color: #0B1220;
           font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
 
         .kp-nego { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px;
           margin: 64px 32px 56px; padding: 38px 40px; border-radius: 22px; border: 1px solid rgba(255,162,54,.3);
           background: linear-gradient(100deg, rgba(255,138,31,.1), rgba(77,184,255,.08)); }
         .kp-nego h2 { margin: 0; font-size: 40px; font-weight: 900; line-height: 1.05; letter-spacing: -.02em; }
-        .kp-nego a { padding: 17px 30px; border-radius: 13px; background: #f1f4fa; color: #050F57 !important; font-weight: 900; font-size: 16px; }
+        .kp-nego a { padding: 17px 30px; border-radius: 13px; background: #f1f4fa; color: #0B1220 !important; font-weight: 900; font-size: 16px; }
 
         @media (max-width: 860px) {
           .kp-hero { grid-template-columns: 1fr; }

@@ -27,7 +27,7 @@ const AntesDepois = () => {
           onPointerMove={(e) => e.buttons === 1 && mover(e.clientX)}
         >
           {/* DEPOIS (fundo) */}
-          <div className="absolute inset-0 bg-[#050F57] flex flex-col items-center justify-center px-6">
+          <div className="absolute inset-0 bg-[#0B1220] flex flex-col items-center justify-center px-6">
             <span className="absolute top-4 right-4 bg-[#0153DD] text-white text-xs font-black px-3 py-1 rounded-full">
               DEPOIS
             </span>
@@ -63,7 +63,7 @@ const AntesDepois = () => {
             className="absolute top-0 bottom-0 w-1 bg-white shadow-[0_0_16px_rgba(255,255,255,.8)]"
             style={{ left: `${pos}%` }}
           >
-            <span className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-11 h-11 rounded-full bg-white text-[#050F57] font-black flex items-center justify-center shadow-lg">
+            <span className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-11 h-11 rounded-full bg-white text-[#0B1220] font-black flex items-center justify-center shadow-lg">
               ⇄
             </span>
           </div>

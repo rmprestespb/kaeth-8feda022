@@ -37,7 +37,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
       className="relative overflow-hidden flex items-center pt-20 pb-4"
       style={{height:"100svh",
         background:
-          "radial-gradient(110% 60% at 50% 42%, #022698 0%, #050F57 48%, #050F57 100%)",
+          "radial-gradient(110% 60% at 50% 42%, #111827 0%, #0B1220 48%, #0B1220 100%)",
       }}
     >
       <div className="absolute -inset-32 robo-grid-bg" aria-hidden="true" />
@@ -167,7 +167,7 @@ const RoboVendedorBanner = ({ whatsappUrl }: RoboVendedorBannerProps) => {
               rel="noopener noreferrer"
               className="robo-cta inline-flex items-center justify-center gap-2 font-extrabold text-base md:text-lg h-11 px-7 rounded-full transition-transform hover:-translate-y-0.5 hover:scale-[1.02]"
               style={{
-                color: "#050F57",
+                color: "#0B1220",
                 background: "linear-gradient(100deg, #0153DD, #8ab6ff 45%, #0153DD)",
               }}
             >
