@@ -28,7 +28,7 @@ const Navbar = () => {
       <div className="container mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <a href="#" className="flex items-center gap-3">
-          <span className="flex items-center gap-2"><span className="text-3xl font-black"><span style={{color:"#F59E0B"}}>T</span><span style={{color:"#0EA5E9"}}>H</span></span><span className="leading-none"><span className="block text-[9px] tracking-[0.35em] text-white/70">AGÊNCIA</span><span className="block text-xl font-black text-white">KAE<span style={{color:"#F59E0B"}}>TH</span></span></span></span>
+          <span className="flex items-center gap-2"><span className="text-5xl font-black"><span style={{color:"#F59E0B"}}>T</span><span style={{color:"#0EA5E9"}}>H</span></span><span className="leading-none"><span className="block text-[11px] tracking-[0.35em] text-white/70">AGÊNCIA</span><span className="block text-3xl font-black text-white">KAE<span style={{color:"#F59E0B"}}>TH</span></span></span></span>
         </a>
 
         {/* Desktop Nav */}

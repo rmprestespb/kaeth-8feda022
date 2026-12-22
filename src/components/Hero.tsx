@@ -1,8 +1,8 @@
 import heroFundo from "@/assets/hero-kaeth-fundo.png";
 const Hero=()=>(
 <section id="inicio" className="relative w-full overflow-hidden" style={{height:"100svh",background:"#111827"}}>
-<img src={heroFundo} alt="" className="absolute inset-0 w-full h-full object-cover object-left"/>
-<div className="relative z-10 h-full container mx-auto px-6 grid md:grid-cols-2 items-center">
+<div className="absolute overflow-hidden" style={{left:"9%",right:"19%",top:"13%",bottom:"17%"}}><img src={heroFundo} alt="" className="absolute inset-0 w-full h-full object-cover object-left"/></div>
+<div className="relative z-10 h-full grid md:grid-cols-2 items-center" style={{marginLeft:"9%",marginRight:"19%",paddingTop:"6%"}}>
 <div className="hidden md:block"/>
 <div className="flex flex-col items-center md:items-start text-center md:text-left pt-20">
 <div className="px-4 py-2 rounded-full border text-[10px] sm:text-[11px] tracking-[0.24em] uppercase text-white/85" style={{borderColor:"rgba(245,158,11,.55)",background:"rgba(17,24,39,.55)"}}>Marketing Digital • Sites • Performance</div>
