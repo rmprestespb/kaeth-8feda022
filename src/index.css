@@ -38,8 +38,8 @@
     --radius: 0.75rem;
 
     /* Custom gradients */
-    --gradient-primary: linear-gradient(135deg, #0153DD 0%, #0136B8 100%);
-    --gradient-primary-hover: linear-gradient(135deg, #1a6bf5 0%, #0153DD 100%);
+    --gradient-primary: linear-gradient(135deg, #F59E0B 0%, #B45309 100%);
+    --gradient-primary-hover: linear-gradient(135deg, #1a6bf5 0%, #F59E0B 100%);
     --gradient-glow: 0 0 40px hsl(217 99% 44% / 0.45), 0 0 80px hsl(218 99% 36% / 0.25);
     --gradient-card: linear-gradient(145deg, #022698 0%, #050F57 100%);
 
@@ -50,14 +50,14 @@
     /* Gold accent (planos / assinatura) */
     --gold: 217 99% 55%;
     --gold-foreground: 0 0% 100%;
-    --gradient-gold: linear-gradient(135deg, #0153DD 0%, #0136B8 100%);
+    --gradient-gold: linear-gradient(135deg, #F59E0B 0%, #B45309 100%);
     --shadow-gold: 0 0 40px hsl(217 99% 44% / 0.35), 0 0 90px hsl(218 99% 36% / 0.15);
 
     /* Bordô / vinho (landing sites por assinatura) */
     --burgundy: 233 89% 18%;
     --wine: 224 97% 31%;
     --bordo: 218 99% 36%;
-    --gradient-burgundy: linear-gradient(160deg, #050F57 0%, #022698 45%, #0136B8 100%);
+    --gradient-burgundy: linear-gradient(160deg, #050F57 0%, #022698 45%, #B45309 100%);
 
     /* Modelos Premium (esmeralda / dourado / grafite) */
     --emerald: 217 99% 44%;
@@ -65,7 +65,7 @@
     --graphite: 233 89% 18%;
     --graphite-foreground: 0 0% 98%;
     --light-gray: 0 0% 97%;
-    --gradient-emerald: linear-gradient(135deg, #0153DD 0%, #0136B8 100%);
+    --gradient-emerald: linear-gradient(135deg, #F59E0B 0%, #B45309 100%);
     --shadow-emerald: 0 0 40px hsl(217 99% 44% / 0.35), 0 18px 60px hsl(218 99% 36% / 0.18);
     --shadow-soft: 0 10px 30px -12px hsl(0 0% 0% / 0.55);
   }
@@ -248,7 +248,7 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #0153DD 0%, #0136B8 100%);
+  background: linear-gradient(180deg, #F59E0B 0%, #B45309 100%);
   border-radius: 4px;
 }
 

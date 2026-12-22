@@ -7,7 +7,7 @@ const SejaParceira = () => {
   return (
     <section className="kaeth-parceria">
       <style>{`
-        .kaeth-parceria { --laranja: #0153DD; --azul: #4db8ff; --tinta: #f1f4fa; --tinta-2: #b3bfd2; --tinta-3: #8d9bb2;
+        .kaeth-parceria { --laranja: #F59E0B; --azul: #4db8ff; --tinta: #f1f4fa; --tinta-2: #b3bfd2; --tinta-3: #8d9bb2;
           font-family: Archivo, Helvetica, sans-serif; color: var(--tinta);
           background: radial-gradient(120% 80% at 12% 0%, #111827 0%, #06080e 55%, #05070c 100%);
           border-radius: 24px; overflow: hidden; border: 1px solid rgba(255,255,255,.08); }
@@ -26,7 +26,7 @@ const SejaParceira = () => {
         .kp-mascote { width: 100%; max-width: 470px; height: auto; display: block; margin: 0 auto;
           filter: drop-shadow(0 32px 48px rgba(0,0,0,.6)); }
         .kp-btn { padding: 15px 26px; border-radius: 12px; font-weight: 700; font-size: 15px;
-          background: linear-gradient(100deg, #0136B8, #4d8dff); color: #0B1220 !important; }
+          background: linear-gradient(100deg, #B45309, #4d8dff); color: #0B1220 !important; }
         .kp-btn-ghost { padding: 15px 26px; border-radius: 12px; border: 1px solid rgba(77,184,255,.4); color: #cfe6ff !important; font-weight: 600; font-size: 15px; }
         .kp-metas { display: flex; gap: 32px; font-size: 12px; color: #7f8da3; flex-wrap: wrap; }
 
@@ -49,13 +49,13 @@ const SejaParceira = () => {
         .kp-card .kp-cta { margin-top: auto; padding: 13px 18px; border-radius: 11px; text-align: center; font-weight: 700; font-size: 14px; }
         .kp-card--laranja { border-color: rgba(255,162,54,.28); background: linear-gradient(170deg, rgba(28,20,12,.9), rgba(8,10,16,.75)); box-shadow: 0 24px 60px -32px rgba(255,138,31,.5); }
         .kp-card--laranja .kp-topo, .kp-card--laranja .kp-preco { color: var(--laranja); }
-        .kp-card--laranja .kp-cta { background: rgba(255,138,31,.14); border: 1px solid rgba(255,162,54,.4); color: #6ba3ff !important; }
+        .kp-card--laranja .kp-cta { background: rgba(255,138,31,.14); border: 1px solid rgba(255,162,54,.4); color: #F59E0B !important; }
         .kp-card--azul { border-color: rgba(77,184,255,.32); background: linear-gradient(170deg, rgba(12,26,44,.92), rgba(8,10,16,.75)); box-shadow: 0 24px 60px -32px rgba(77,184,255,.45); }
         .kp-card--azul .kp-topo, .kp-card--azul .kp-preco { color: var(--azul); }
         .kp-card--azul .kp-cta { background: rgba(77,184,255,.14); border: 1px solid rgba(77,184,255,.45); color: #b9e2ff !important; }
-        .kp-card--destaque .kp-cta { background: linear-gradient(100deg, #0136B8, #4d8dff); color: #0B1220 !important; }
+        .kp-card--destaque .kp-cta { background: linear-gradient(100deg, #B45309, #4d8dff); color: #0B1220 !important; }
         .kp-selo { position: absolute; top: -12px; left: 26px; padding: 5px 12px; border-radius: 999px;
-          background: linear-gradient(100deg, #0136B8, #4db8ff); color: #0B1220;
+          background: linear-gradient(100deg, #B45309, #4db8ff); color: #0B1220;
           font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; }
 
         .kp-nego { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px;

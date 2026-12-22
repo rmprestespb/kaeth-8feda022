@@ -28,7 +28,7 @@ const AntesDepois = () => {
         >
           {/* DEPOIS (fundo) */}
           <div className="absolute inset-0 bg-[#0B1220] flex flex-col items-center justify-center px-6">
-            <span className="absolute top-4 right-4 bg-[#0153DD] text-white text-xs font-black px-3 py-1 rounded-full">
+            <span className="absolute top-4 right-4 bg-[#F59E0B] text-white text-xs font-black px-3 py-1 rounded-full">
               DEPOIS
             </span>
             <p className="text-white/70 text-xs tracking-[0.3em] uppercase">Agência</p>
@@ -36,7 +36,7 @@ const AntesDepois = () => {
               KA<span className="text-[#3399ff]">ETH</span>
             </p>
             <p className="text-white font-bold mt-2">Sua marca com presença de verdade</p>
-            <span className="mt-5 bg-[#0153DD] text-white font-bold px-6 py-3 rounded-full text-sm">
+            <span className="mt-5 bg-[#F59E0B] text-white font-bold px-6 py-3 rounded-full text-sm">
               Começar um projeto
             </span>
           </div>

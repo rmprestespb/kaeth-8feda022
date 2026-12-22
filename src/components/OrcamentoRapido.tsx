@@ -18,7 +18,7 @@ const OrcamentoRapido = () => {
   const botao = (ativo: boolean) =>
     `px-5 py-3 rounded-full font-semibold text-sm transition-all hover:scale-105 ${
       ativo
-        ? "bg-[#0153DD] text-white shadow-[0_0_24px_rgba(1,83,221,.6)]"
+        ? "bg-[#F59E0B] text-white shadow-[0_0_24px_rgba(245,158,11,.6)]"
         : "bg-white/10 text-white border border-white/25 hover:bg-white/20"
     }`;
 

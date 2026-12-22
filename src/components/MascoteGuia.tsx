@@ -37,7 +37,7 @@ const MascoteGuia = () => {
     <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-2" style={aberto ? undefined : { animation: "mascote-flutua 14s ease-in-out infinite" }}>
       {aberto && (
         <div className="w-[430px] max-w-[94vw] rounded-3xl bg-[#0a1a6e] border border-white/20 shadow-2xl overflow-hidden">
-          <div className="bg-[#0153DD] text-white font-black px-4 py-3 text-sm">
+          <div className="bg-[#F59E0B] text-white font-black px-4 py-3 text-sm">
             Mascote Kaeth
           </div>
           <div className="h-[420px] max-h-[55vh] overflow-y-auto p-3 space-y-2">
@@ -45,7 +45,7 @@ const MascoteGuia = () => {
               <div
                 key={i}
                 className={`max-w-[85%] px-3 py-2 rounded-2xl text-sm ${
-                  m.de === "eu" ? "ml-auto bg-[#0153DD] text-white" : "bg-white/10 text-white"
+                  m.de === "eu" ? "ml-auto bg-[#F59E0B] text-white" : "bg-white/10 text-white"
                 }`}
               >
                 {m.texto}
@@ -57,7 +57,7 @@ const MascoteGuia = () => {
               <button
                 key={p.pergunta}
                 onClick={() => perguntar(p)}
-                className="bg-white/10 border border-white/25 text-white text-xs font-semibold px-3 py-2 rounded-full hover:bg-[#0153DD] transition-colors"
+                className="bg-white/10 border border-white/25 text-white text-xs font-semibold px-3 py-2 rounded-full hover:bg-[#F59E0B] transition-colors"
               >
                 {p.pergunta}
               </button>
@@ -82,7 +82,7 @@ const MascoteGuia = () => {
       <button
         onClick={() => setAberto(!aberto)}
         aria-label="Abrir mascote guia"
-        className="w-24 h-24 rounded-full bg-[#0153DD] border-2 border-white/40 shadow-[0_0_24px_rgba(1,83,221,.7)] overflow-hidden hover:scale-105 transition-transform"
+        className="w-24 h-24 rounded-full bg-[#F59E0B] border-2 border-white/40 shadow-[0_0_24px_rgba(245,158,11,.7)] overflow-hidden hover:scale-105 transition-transform"
       >
         <img src={mascote} alt="Mascote Kaeth" className="w-full h-full object-cover object-top" />
       </button>
