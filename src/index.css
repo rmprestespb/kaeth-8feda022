@@ -7,7 +7,7 @@
 
 @layer base {
   :root {
-    --background: 233 89% 18%;
+    --background: 222 47% 8%;
     --foreground: 0 0% 98%;
 
     --card: 224 97% 22%;
@@ -93,7 +93,7 @@
 
   body {
     @apply bg-background text-foreground font-sans antialiased;
-    background: linear-gradient(135deg, #050F57 0%, #0153DD 55%, #06b6d4 130%) fixed;
+    background: radial-gradient(90% 80% at 80% 20%,rgba(14,165,233,.14),transparent 55%),radial-gradient(60% 60% at 12% 85%,rgba(245,158,11,.10),transparent 55%),#0B1220 fixed;
     font-family: 'Inter', sans-serif;
   }
 }
