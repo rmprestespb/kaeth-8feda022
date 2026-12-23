@@ -99,17 +99,17 @@ const ContactForm = () => {
   };
 
   return (
-    <section id="contato" className="py-20 bg-gradient-to-b from-background to-muted/30">
+    <section id="contato" className="pt-28 pb-14" style={{background:"radial-gradient(70% 50% at 88% 8%,rgba(14,165,233,.20),transparent 55%),radial-gradient(55% 45% at 6% 80%,rgba(245,158,11,.16),transparent 55%),linear-gradient(rgba(148,163,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.07) 1px,transparent 1px),#0B1220"}}>
       <div className="container mx-auto px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
-          className="text-center mb-12"
+          className="text-center mb-8"
         >
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Solicite seu <span className="text-primary">Orçamento</span>
+          <div className="flex justify-center mb-4"><span className="px-4 py-1.5 rounded-full text-[11px] tracking-[0.24em] uppercase border" style={{borderColor:"rgba(245,158,11,.55)",color:"#FBBF24"}}>Solicite seu orçamento</span></div><h2 className="text-3xl md:text-5xl font-bold mb-4">
+            Solicite seu <span style={{color:"#F59E0B"}}>Orçamento</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
             Preencha o formulário abaixo e entraremos em contato o mais rápido possível
@@ -126,7 +126,7 @@ const ContactForm = () => {
         >
           <form
             onSubmit={handleSubmit(onSubmit)}
-            className="bg-card border border-border rounded-2xl p-6 md:p-8 shadow-lg space-y-6"
+            className="rounded-3xl p-6 md:p-8 space-y-5" style={{background:"linear-gradient(135deg,rgba(245,158,11,.13),rgba(17,24,39,.78) 40%,rgba(14,165,233,.15))",border:"1px solid rgba(245,158,11,.40)",boxShadow:"0 24px 60px rgba(0,0,0,.45)"}}
           >
             <div className="grid md:grid-cols-2 gap-6">
               <div className="space-y-2">
@@ -205,7 +205,7 @@ const ContactForm = () => {
             <Button
               type="submit"
               size="lg"
-              className="w-full"
+              className="w-full font-extrabold" style={{background:"#F59E0B",color:"#111827"}}
               disabled={isSubmitting}
             >
               {isSubmitting ? (
