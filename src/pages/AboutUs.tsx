@@ -6,11 +6,11 @@ import { Target, Eye, Heart } from "lucide-react";
 const glass={background:"linear-gradient(135deg,rgba(245,158,11,.14),rgba(17,24,39,.72) 38%,rgba(14,165,233,.16))",border:"1px solid rgba(245,158,11,.38)",boxShadow:"0 0 0 1px rgba(14,165,233,.12),0 24px 60px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08)",backdropFilter:"blur(14px)"} as React.CSSProperties;
 const AboutUs = () => {
   return (
-    <main className="min-h-screen overflow-x-hidden" style={{background:"radial-gradient(70% 50% at 88% 8%,rgba(14,165,233,.22),transparent 55%),radial-gradient(55% 45% at 6% 38%,rgba(245,158,11,.18),transparent 55%),linear-gradient(rgba(148,163,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.07) 1px,transparent 1px),#0B1220"}}>
+    <main className="h-[100svh] overflow-y-auto overflow-x-hidden snap-y snap-mandatory scroll-smooth" style={{background:"radial-gradient(70% 50% at 88% 8%,rgba(14,165,233,.22),transparent 55%),radial-gradient(55% 45% at 6% 38%,rgba(245,158,11,.18),transparent 55%),linear-gradient(rgba(148,163,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.07) 1px,transparent 1px),#0B1220"}}>
       <Navbar />
       
       {/* Hero Section */}
-      <section className="pt-32 pb-8 px-6"><div className="flex justify-center mb-5"><span className="px-4 py-1.5 rounded-full text-[11px] tracking-[0.28em] uppercase border" style={{borderColor:"rgba(245,158,11,.55)",color:"#FBBF24",background:"rgba(17,24,39,.6)"}}>Quem Somos</span></div>
+      <section className="snap-start min-h-[100svh] flex flex-col justify-center pt-24 pb-4 px-6"><div className="flex justify-center mb-5"><span className="px-4 py-1.5 rounded-full text-[11px] tracking-[0.28em] uppercase border" style={{borderColor:"rgba(245,158,11,.55)",color:"#FBBF24",background:"rgba(17,24,39,.6)"}}>Quem Somos</span></div>
         <div className="container mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold text-center mb-4">
             <span style={{color:"#F59E0B"}}>Quem Somos</span>
@@ -22,7 +22,7 @@ const AboutUs = () => {
       </section>
 
       {/* Founder Section */}
-      <section className="py-10 px-6 relative"><div className="hidden lg:block absolute left-[8%] top-24 w-56 h-36 rounded-2xl border border-sky-300/20"/><div className="hidden lg:block absolute right-[6%] top-16 w-64 h-44 rounded-2xl border border-sky-300/20"/><div className="hidden lg:block absolute right-[10%] bottom-10 w-72 h-40 rounded-2xl border border-sky-300/15"/>
+      <section className="snap-start px-6 relative -mt-[38svh]"><div className="hidden lg:block absolute left-[8%] top-24 w-56 h-36 rounded-2xl border border-sky-300/20"/><div className="hidden lg:block absolute right-[6%] top-16 w-64 h-44 rounded-2xl border border-sky-300/20"/><div className="hidden lg:block absolute right-[10%] bottom-10 w-72 h-40 rounded-2xl border border-sky-300/15"/>
         <div className="max-w-6xl mx-auto relative">
           <div className="grid md:grid-cols-2 gap-0 items-stretch rounded-3xl p-4 md:p-6" style={glass}>
             {/* Image */}
@@ -60,7 +60,7 @@ const AboutUs = () => {
       </section>
 
       {/* Filosofia e Propósito */}
-      <section className="py-16 px-6">
+      <section className="snap-start min-h-[100svh] flex items-center py-16 px-6">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-6">
             Transformando Dados em Arte<br/><span style={{color:"#F59E0B"}}>e Design em </span><span style={{color:"#0EA5E9"}}>Resultados</span>
