@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Check, Star, Zap, Target, Palette, PenTool, BarChart3, Users, Clock } from "lucide-react";
-import SejaParceira from "./SejaParceira";
 
 type SubTabType = "unidades" | "carrosseis" | "combos";
 
@@ -301,7 +300,7 @@ const CriativosPricing = () => {
           {/* Unidades Content */}
           {activeSubTab === "unidades" && (
             <div className="-mx-6 md:-mx-8">
-              <SejaParceira />
+              
             </div>
           )}
 

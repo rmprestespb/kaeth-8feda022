@@ -112,13 +112,13 @@ const Footer = () => {
             <ul className="space-y-4">
               <li className="flex items-center gap-3 text-sm">
                 <Mail className="w-4 h-4 text-primary flex-shrink-0" />
-                <a href="mailto:contato@nexusstudio.com" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a href="mailto:robsonprestes@kaeth.com" className="text-muted-foreground hover:text-foreground transition-colors">
                   robsonprestes@kaeth.com
                 </a>
               </li>
               <li className="flex items-center gap-3 text-sm">
                 <Phone className="w-4 h-4 text-primary flex-shrink-0" />
-                <a href="tel:+5511999999999" className="text-muted-foreground hover:text-foreground transition-colors">
+                <a href="tel:+5546999350070" className="text-muted-foreground hover:text-foreground transition-colors">
                   (46) 99935 - 0070
                 </a>
               </li>
@@ -136,13 +136,6 @@ const Footer = () => {
         <div className="pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
           <p>© {currentYear} KaethStudio. Todos os direitos reservados.</p>
           <div className="flex items-center gap-4">
-            <Link 
-              to="/admin/login" 
-              className="flex items-center gap-1 hover:text-foreground transition-colors"
-            >
-              <Settings className="w-3 h-3" />
-              Admin
-            </Link>
             <p>
               Desenvolvido com{" "}
               <span className="gradient-text">♥</span> no Brasil
