@@ -99,8 +99,8 @@ const ContactForm = () => {
   };
 
   return (
-    <section id="contato" className="pt-28 pb-14" style={{background:"radial-gradient(70% 50% at 88% 8%,rgba(14,165,233,.20),transparent 55%),radial-gradient(55% 45% at 6% 80%,rgba(245,158,11,.16),transparent 55%),linear-gradient(rgba(148,163,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.07) 1px,transparent 1px),#0B1220"}}>
-      <div className="container mx-auto px-4">
+    <section id="contato" className="relative overflow-hidden pt-28 pb-14" style={{background:"radial-gradient(70% 50% at 88% 8%,rgba(14,165,233,.20),transparent 55%),radial-gradient(55% 45% at 6% 80%,rgba(245,158,11,.16),transparent 55%),linear-gradient(rgba(148,163,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.07) 1px,transparent 1px),#0B1220"}}>
+      <div aria-hidden className="pointer-events-none absolute inset-0"><div className="absolute -right-24 top-10 w-[520px] h-[520px] rounded-full" style={{background:"radial-gradient(circle,rgba(14,165,233,.34),transparent 65%)"}}/><div className="absolute -left-28 bottom-0 w-[520px] h-[520px] rounded-full" style={{background:"radial-gradient(circle,rgba(245,158,11,.30),transparent 65%)"}}/><svg className="absolute right-[6%] top-32 w-72 h-40 opacity-60" viewBox="0 0 288 160" fill="none"><path d="M10 30 H120 L170 80 H278" stroke="#38BDF8" strokeWidth="1.5"/><circle cx="10" cy="30" r="4" fill="#38BDF8"/><rect x="164" y="74" width="12" height="12" stroke="#38BDF8"/></svg><svg className="absolute left-[4%] bottom-24 w-72 h-40 opacity-60" viewBox="0 0 288 160" fill="none"><path d="M10 120 H110 L160 70 H278" stroke="#F59E0B" strokeWidth="1.5"/><circle cx="278" cy="70" r="4" fill="#F59E0B"/><rect x="104" y="114" width="12" height="12" stroke="#F59E0B"/></svg></div><div className="container mx-auto px-4 relative">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
