@@ -6,7 +6,7 @@ import { Target, Eye, Heart } from "lucide-react";
 const glass={background:"linear-gradient(135deg,rgba(245,158,11,.14),rgba(17,24,39,.72) 38%,rgba(14,165,233,.16))",border:"1px solid rgba(245,158,11,.38)",boxShadow:"0 0 0 1px rgba(14,165,233,.12),0 24px 60px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08)",backdropFilter:"blur(14px)"} as React.CSSProperties;
 const AboutUs = () => {
   return (
-    <main className="min-h-screen overflow-x-hidden" style={{background:"radial-gradient(70% 50% at 88% 8%,rgba(14,165,233,.20),transparent 55%),radial-gradient(55% 45% at 6% 38%,rgba(245,158,11,.16),transparent 55%),#0B1220"}}>
+    <main className="min-h-screen overflow-x-hidden" style={{background:"radial-gradient(70% 50% at 88% 8%,rgba(14,165,233,.22),transparent 55%),radial-gradient(55% 45% at 6% 38%,rgba(245,158,11,.18),transparent 55%),linear-gradient(rgba(148,163,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.07) 1px,transparent 1px),#0B1220"}}>
       <Navbar />
       
       {/* Hero Section */}
@@ -22,12 +22,12 @@ const AboutUs = () => {
       </section>
 
       {/* Founder Section */}
-      <section className="py-16 px-6">
-        <div className="container mx-auto">
+      <section className="py-10 px-6 relative"><div className="hidden lg:block absolute left-[8%] top-24 w-56 h-36 rounded-2xl border border-sky-300/20"/><div className="hidden lg:block absolute right-[6%] top-16 w-64 h-44 rounded-2xl border border-sky-300/20"/><div className="hidden lg:block absolute right-[10%] bottom-10 w-72 h-40 rounded-2xl border border-sky-300/15"/>
+        <div className="max-w-6xl mx-auto relative">
           <div className="grid md:grid-cols-2 gap-0 items-stretch rounded-3xl p-4 md:p-6" style={glass}>
             {/* Image */}
             <div className="relative">
-              <div className="aspect-[4/5] rounded-2xl overflow-hidden gradient-border">
+              <div className="aspect-[4/3.4] rounded-2xl overflow-hidden gradient-border">
                 <img 
                   src={robsonImage} 
                   alt="Robson Prestes - Fundador da Kaeth" 
@@ -42,16 +42,16 @@ const AboutUs = () => {
               <h2 className="text-3xl md:text-4xl font-bold">
                 <span style={{color:"#F59E0B"}}>Robson Prestes</span>
               </h2>
-              <p className="text-muted-foreground text-lg leading-relaxed">
+              <p className="text-muted-foreground text-base leading-relaxed">
                 Meu nome é Robson Prestes e minha trajetória sempre foi pautada pela gestão de projetos e pela liderança de equipes. Após anos à frente de operações complexas e coordenação estratégica, percebi que era o momento de aplicar essa expertise em um projeto próprio, onde a qualidade e a entrega técnica caminhassem lado a lado com a visão de negócio.
               </p>
-              <p className="text-muted-foreground text-lg leading-relaxed">
+              <p className="text-muted-foreground text-base leading-relaxed">
                 <span className="text-foreground font-semibold">Assim nasceu a Kaeth.</span>
               </p>
-              <p className="text-muted-foreground text-lg leading-relaxed">
+              <p className="text-muted-foreground text-base leading-relaxed">
                 Fundei a agência não apenas para criar designs, mas para oferecer uma consultoria criativa que entende as dores do empreendedor. Minha experiência como líder me ensinou que um projeto só é bem-sucedido quando une organização, cumprimento de prazos e um resultado visual que realmente converte em lucro para o cliente.
               </p>
-              <p className="text-muted-foreground text-lg leading-relaxed">
+              <p className="text-muted-foreground text-base leading-relaxed">
                 Na Kaeth, com um time de especialistas, tiramos sua empresa do comum para posicioná-la como referência no digital.
               </p>
             </div>
@@ -61,7 +61,7 @@ const AboutUs = () => {
 
       {/* Filosofia e Propósito */}
       <section className="py-16 px-6">
-        <div className="container mx-auto">
+        <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-6">
             Transformando Dados em Arte<br/><span style={{color:"#F59E0B"}}>e Design em </span><span style={{color:"#0EA5E9"}}>Resultados</span>
           </h2>
@@ -75,10 +75,10 @@ const AboutUs = () => {
             <h3 className="text-2xl md:text-3xl font-bold mb-6 text-center">
               <span style={{color:"#F59E0B"}}>Nossa Filosofia</span>
             </h3>
-            <p className="text-muted-foreground text-lg leading-relaxed text-center max-w-4xl mx-auto mb-4">
+            <p className="text-muted-foreground text-base leading-relaxed text-center max-w-4xl mx-auto mb-4">
               Não entregamos apenas um logotipo ou um site; entregamos a identidade que sua empresa precisa para se destacar e a infraestrutura digital para converter visitantes em clientes.
             </p>
-            <p className="text-muted-foreground text-lg leading-relaxed text-center max-w-4xl mx-auto">
+            <p className="text-muted-foreground text-base leading-relaxed text-center max-w-4xl mx-auto">
               Com nossa expertise em Power BI, fechamos o ciclo do crescimento, permitindo que você visualize seus resultados com clareza e tome decisões baseadas em fatos, não em palpites.
             </p>
           </div>
