@@ -34,7 +34,7 @@ const MascoteGuia = () => {
     setMsgs([...msgs, { de: "eu", texto: p.pergunta }, { de: "mascote", texto: p.resposta }]);
 
   return (
-    <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-2" style={aberto ? undefined : { animation: "mascote-flutua 14s ease-in-out infinite" }}>
+    <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-2">
       {aberto && (
         <div className="w-[430px] max-w-[94vw] rounded-3xl bg-[#0a1a6e] border border-white/20 shadow-2xl overflow-hidden">
           <div className="bg-[#0153DD] text-white font-black px-4 py-3 text-sm">
