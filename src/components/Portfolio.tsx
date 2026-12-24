@@ -1,6 +1,6 @@
 import {useEffect,useRef,useState} from "react";
-import carleane from "@/assets/cliente-carleane.webp";import celso from "@/assets/cliente-celso.webp";import galpao from "@/assets/cliente-galpao64.webp";import obpo from "@/assets/cliente-obpo.webp";import redebpo from "@/assets/cliente-redebpo.webp";
-const imgs=[carleane,celso,galpao,obpo,redebpo];
+import carleane from "@/assets/cliente-carleane.webp";import celso from "@/assets/cliente-celso.webp";import galpao from "@/assets/cliente-galpao64.webp";import obpo from "@/assets/cliente-obpo.webp";import redebpo from "@/assets/cliente-redebpo.webp";import magnifica from "@/assets/cliente-magnifica.webp";
+const imgs=[carleane,celso,galpao,obpo,redebpo,magnifica];
 const Portfolio=()=>{const [i,setI]=useState(0);const x=useRef<number|null>(null);
 useEffect(()=>{const t=setInterval(()=>setI(v=>(v+1)%imgs.length),3500);return()=>clearInterval(t)},[]);
 return(<section id="portfolio" className="relative py-20 px-5 overflow-hidden"><h2 className="text-3xl sm:text-4xl font-black text-white text-center">Projetos <span style={{color:"#F59E0B"}}>reais</span></h2>
